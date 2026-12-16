@@ -1,12 +1,12 @@
 {
-  "version": "20261201",
-  "updated_at": "2026-12-01T12:33:01.362282+00:00",
+  "version": "20261216",
+  "updated_at": "2026-12-16T05:17:57.115699+00:00",
   "stats": {
-    "total_pools": 44,
-    "char_pools": 20,
-    "weapon_pools": 24,
-    "banner_char_images": 20,
-    "banner_weapon_images": 24,
+    "total_pools": 46,
+    "char_pools": 21,
+    "weapon_pools": 25,
+    "banner_char_images": 21,
+    "banner_weapon_images": 25,
     "char_portraits": 33,
     "weapon_portraits": 74
   }
